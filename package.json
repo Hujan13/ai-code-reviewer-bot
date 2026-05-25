@@ -1,0 +1,28 @@
+{
+  "name": "ai-code-reviewer-bot",
+  "version": "1.0.0",
+  "description": "AI-powered Telegram bot for automated code review",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "keywords": [
+    "telegram",
+    "bot",
+    "code-review",
+    "ai",
+    "hermes",
+    "static-analysis"
+  ],
+  "author": "TiusLauren",
+  "license": "MIT",
+  "dependencies": {
+    "node-telegram-bot-api": "^0.66.0",
+    "dotenv": "^16.4.7",
+    "axios": "^1.7.9"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
